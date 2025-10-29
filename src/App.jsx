@@ -66,9 +66,97 @@ function App() {
                     <div className="row">
                       <NewsCard isVideo="true"></NewsCard>
 
-                      <NewsCard auxClass="col-6"></NewsCard>
+                      <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-6" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
                     </div>
 
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="row">
+                        <NewsCard auxClass="col-4" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-4" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-4" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <NewsCard auxClass="col-4" 
+                        category="Perdedores"
+                        text="El perdedor del año"
+                        img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                        </NewsCard>
+                        <div class="col-4">
+
+                        </div>
+
+                        <div class="col-4">
+                            <div class="row">
+                                <NewsCard auxClass="col-12" 
+                                category="Perdedores"
+                                text="El perdedor del año"
+                                alt="1"
+                                img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                                </NewsCard>
+                                <NewsCard auxClass="col-12" 
+                                category="Perdedores"
+                                text="El perdedor del año"
+                                alt="1"
+                                img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
+                                </NewsCard>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
