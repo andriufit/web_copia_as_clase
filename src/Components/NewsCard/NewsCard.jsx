@@ -52,19 +52,19 @@ function NewsCard(props) {
             {
                 isAltContainer ? 
                 (
-                    <div class="card-news-alt-content">
-                        <div class="card-category-container">
+                    <div className="card-news-alt-content">
+                        <div className="card-category-container">
                             <a href="#">
                                 sociedad
                             </a>
                         </div>
-                        <div class="card-text-container">
+                        <div className="card-text-container">
                             <a href="#">
                                 Alfonso Muñoz, funcionario de la Seguridad Social, en 2026: “Será el 100%” 
                             </a>
                         </div>
-                        <div class="card-footer-container">
-                            <span>AS ACTUALIDAD</span> <i class="bi bi-chat-right"></i>
+                        <div className="card-footer-container">
+                            <span>AS ACTUALIDAD</span> <i className="bi bi-chat-right"></i>
                         </div>
                     </div>
                 ) :

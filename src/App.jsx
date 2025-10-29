@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 
 import NewsCard from './Components/NewsCard/NewsCard';
+import OpinionContainer from './Components/OpinionContainer/OpinionContainer';
 
 
 
@@ -113,9 +114,9 @@ function App() {
 
                 </div>
             </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="row">
+            <div className="row">
+                <div className="col-12">
+                    <div className="row">
                         <NewsCard auxClass="col-4" 
                         category="Perdedores"
                         text="El perdedor del año"
@@ -136,12 +137,12 @@ function App() {
                         text="El perdedor del año"
                         img="https://img.asmedia.epimg.net/resizer/v2/2QRFB6COQ5JSDOKUPLOU6RDSZM.jpg?auth=35fa629c963aaacaa6c5b93f6bda9398385eb1d9223a5fba2f9f929d8c389339&width=480&height=270&focal=1664%2C1664"> 
                         </NewsCard>
-                        <div class="col-4">
+                        <div className="col-4">
 
                         </div>
 
-                        <div class="col-4">
-                            <div class="row">
+                        <div className="col-4">
+                            <div className="row">
                                 <NewsCard auxClass="col-12" 
                                 category="Perdedores"
                                 text="El perdedor del año"
@@ -158,6 +159,9 @@ function App() {
                         </div>
                     </div>
                 </div>
+            </div>
+             <div className="row">
+                <OpinionContainer></OpinionContainer>
             </div>
         </div>
 
